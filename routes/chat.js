@@ -14,7 +14,7 @@ router.get('/', function (req, res) {
             res.status(500).send({"err": err});
         }
 
-        res.status(200).send(data);
+        res.status(201).send(data);
     });
 
 
